@@ -206,13 +206,9 @@ RIPENX/
 
 ---
 
-## 8. Contributor
-
-- **Dhanush Dhamodharan** — Contributor & Developer ([GitHub](https://github.com/Dhanush-Vel))
-
 ---
 
-## 9. Quick Start — How to Run
+## 8. Quick Start — How to Run
 
 ```bash
 # 1. Install dependencies
