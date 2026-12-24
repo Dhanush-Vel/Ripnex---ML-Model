@@ -1,0 +1,9 @@
+model_name,val_rmse,val_mae,val_r2,val_median_ae,val_max_error,train_time_sec
+LightGBM,0.3709,0.2648,0.9578,0.1897,2.2553,0.103
+GradientBoostingRegressor,0.3721,0.2649,0.9575,0.1849,2.0807,1.585
+XGBoost,0.3725,0.2639,0.9575,0.1832,2.0586,0.145
+HistGradientBoostingRegressor,0.3739,0.2651,0.9571,0.1823,2.225,0.316
+ExtraTreesRegressor,0.381,0.2694,0.9555,0.1866,2.1691,0.112
+RandomForestRegressor,0.3843,0.2728,0.9547,0.1885,2.1424,0.185
+Linear Regression,0.73,0.4964,0.8366,0.3401,4.6465,0.006
+Ridge Regression,0.73,0.4965,0.8366,0.3401,4.6472,0.005

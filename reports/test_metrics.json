@@ -1,0 +1,8 @@
+{
+    "mae": 2.3534,
+    "rmse": 2.9555,
+    "r2": 0.9895,
+    "max_error": 10.136,
+    "median_absolute_error": 1.9969,
+    "num_test_samples": 3150
+}

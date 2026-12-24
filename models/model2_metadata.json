@@ -1,0 +1,53 @@
+{
+    "model_name": "LightGBM",
+    "model_type": "LGBMRegressor",
+    "pipeline_steps": [
+        "preprocessor",
+        "regressor"
+    ],
+    "features": [
+        "fruit_name",
+        "ripeness_percentage",
+        "temperature_c",
+        "humidity_percent"
+    ],
+    "derived_features_used": false,
+    "target": "days_remaining",
+    "training_dataset": "model2_synthetic_dataset.csv",
+    "dataset_rows": 21000,
+    "file_size_kb": 412.3,
+    "training_date": "2026-09-29T21:08:46.158657",
+    "random_state": 42,
+    "validation_metrics": {
+        "rmse": 0.3709,
+        "mae": 0.2648,
+        "r2": 0.9578,
+        "median_absolute_error": 0.1897,
+        "max_error": 2.2553
+    },
+    "test_metrics": {
+        "mae": 0.2677,
+        "rmse": 0.3805,
+        "r2": 0.9509,
+        "median_absolute_error": 0.1869,
+        "max_error": 2.4615,
+        "num_test_samples": 3150,
+        "per_sample_latency_ms": 0.002
+    },
+    "fruit_classes": [
+        "Mango",
+        "Banana",
+        "Apple",
+        "Orange",
+        "Papaya",
+        "Guava"
+    ],
+    "readiness_categories": {
+        "0-1 day": "Ready Today",
+        "1-2 days": "1\u20132 Days",
+        "2-3 days": "2\u20133 Days",
+        "3-5 days": "3\u20135 Days",
+        "5+ days": "5+ Days"
+    },
+    "warning": "Model 2 was trained on synthetic biological data and requires physical shelf-life calibration before production deployment."
+}

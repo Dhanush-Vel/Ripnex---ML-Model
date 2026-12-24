@@ -1,0 +1,9 @@
+{
+    "mae": 0.2677,
+    "rmse": 0.3805,
+    "r2": 0.9509,
+    "median_absolute_error": 0.1869,
+    "max_error": 2.4615,
+    "num_test_samples": 3150,
+    "per_sample_latency_ms": 0.002
+}

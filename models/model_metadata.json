@@ -1,0 +1,56 @@
+{
+    "model_name": "HistGradientBoostingRegressor",
+    "model_type": "HistGradientBoostingRegressor",
+    "pipeline_steps": [
+        "preprocessor",
+        "regressor"
+    ],
+    "training_dataset": "RIPENX_Ripeness_Synthetic_Dataset_21000.csv",
+    "dataset_rows": 21000,
+    "features": [
+        "fruit_name",
+        "ethylene_response"
+    ],
+    "target": "ripeness_percentage",
+    "training_date": "2026-09-29T18:00:17.730988",
+    "random_state": 42,
+    "validation_metrics": {
+        "mae": 2.3413,
+        "rmse": 2.9376,
+        "r2": 0.9898,
+        "max_error": 12.0493,
+        "median_absolute_error": 2.0271
+    },
+    "test_metrics": {
+        "mae": 2.3534,
+        "rmse": 2.9555,
+        "r2": 0.9895,
+        "max_error": 10.136,
+        "median_absolute_error": 1.9969,
+        "num_test_samples": 3150
+    },
+    "fruit_classes": [
+        "Mango",
+        "Banana",
+        "Apple",
+        "Orange",
+        "Papaya",
+        "Guava"
+    ],
+    "ripeness_stage_thresholds": {
+        "unripe": [
+            0.0,
+            40.0
+        ],
+        "ripe": [
+            40.0,
+            80.0
+        ],
+        "overripe": [
+            80.0,
+            100.0
+        ]
+    },
+    "data_type": "synthetic",
+    "warning": "This model is a prototype trained on synthetic data and requires real ME3-C2H4 calibration data before production use."
+}
